@@ -215,7 +215,7 @@ git push -u origin main
 
 `gradle-wrapper.jar` 是二进制文件（约 60MB），无法放进 Git。有两种方式获取：
 
-**方式 A：CI 自动下载**（推荐，已配置）
+**方式 A：CI 自动下载**（推荐，已配置） 
 **方式 B：手动放置**
 ```bash
 curl -L -o /tmp/gradle.zip \
